@@ -1,0 +1,7 @@
+{
+  "name": "chess-library",
+  "version-string": "0.0.0-20250723",
+  "description": "Header-only C++ chess rules library (Disservin)",
+  "homepage": "https://github.com/Disservin/chess-library",
+  "license": "MIT"
+}
